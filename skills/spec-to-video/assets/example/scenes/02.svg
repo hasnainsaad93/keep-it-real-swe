@@ -1,0 +1,14 @@
+<!-- Scene 3. "pop" makes the number land; "travel" moves the loaf across during its sentence. -->
+<g data-s="0">
+  <circle class="s-ok pop" cx="250" cy="250" r="90"/>
+  <text class="t-on-ok" x="250" y="282" font-size="96" font-weight="700" text-anchor="middle">0</text>
+  <text x="250" y="390" font-size="28" font-weight="600" text-anchor="middle">orders lost in a week</text>
+</g>
+<g data-s="1">
+  <rect class="s-ink" x="470" y="330" width="400" height="6" rx="3"/>
+  <g class="travel" data-dx="300">
+    <rect class="s-high" x="480" y="270" width="90" height="56" rx="28"/>
+    <path class="s-line" d="M505 284 l8 14 M525 284 l8 14 M545 284 l8 14"/>
+  </g>
+  <text x="670" y="390" font-size="28" font-weight="600" text-anchor="middle">bake what was ordered</text>
+</g>

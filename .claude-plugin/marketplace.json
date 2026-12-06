@@ -1,0 +1,17 @@
+{
+  "name": "keep-it-real-swe",
+  "owner": {
+    "name": "Hasnain Saad",
+    "url": "https://github.com/hasnainsaad93"
+  },
+  "description": "Software engineering workflow skills that take the grind out of understanding specs, reading code and starting an idea.",
+  "plugins": [
+    {
+      "name": "keep-it-real-swe",
+      "source": "./",
+      "description": "Workflow skills for developers: understand specs, code and ideas faster. Starts with spec-to-video, which turns a long spec into a narrated explainer video.",
+      "category": "engineering",
+      "keywords": ["engineering", "skills", "specs", "video", "onboarding"]
+    }
+  ]
+}

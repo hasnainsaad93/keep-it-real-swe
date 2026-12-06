@@ -1,0 +1,15 @@
+{
+  "name": "keep-it-real-swe",
+  "version": "0.1.0",
+  "description": "Workflow skills for developers: understand specs, code and ideas faster. Starts with spec-to-video, which turns a long spec into a narrated explainer video.",
+  "author": {
+    "name": "Hasnain Saad",
+    "url": "https://github.com/hasnainsaad93"
+  },
+  "repository": "https://github.com/hasnainsaad93/keep-it-real-swe",
+  "license": "MIT",
+  "keywords": ["engineering", "skills", "specs", "video", "onboarding"],
+  "skills": [
+    "./skills/spec-to-video"
+  ]
+}

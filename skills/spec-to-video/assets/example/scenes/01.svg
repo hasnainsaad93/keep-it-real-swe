@@ -1,0 +1,14 @@
+<!-- Scene 2. A checklist: one row per sentence, each tick drawn as its sentence starts. -->
+<g data-s="0"><text x="480" y="110" font-size="40" font-weight="700" text-anchor="middle">Three steps</text></g>
+<g data-s="1">
+  <rect class="s-box" x="230" y="173" width="40" height="40" rx="8"/><path class="draw st-ok" d="M239 194 l10 11 l17 -22"/>
+  <text x="296" y="204" font-size="32" font-weight="600">One tablet at the counter</text>
+</g>
+<g data-s="2">
+  <rect class="s-box" x="230" y="263" width="40" height="40" rx="8"/><path class="draw st-ok" d="M239 284 l10 11 l17 -22"/>
+  <text x="296" y="294" font-size="32" font-weight="600">Type each order in</text>
+</g>
+<g data-s="3">
+  <rect class="s-box" x="230" y="353" width="40" height="40" rx="8"/><path class="draw st-ok" d="M239 374 l10 11 l17 -22"/>
+  <text x="296" y="384" font-size="32" font-weight="600">Print the baking list each evening</text>
+</g>

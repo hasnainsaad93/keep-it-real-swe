@@ -1,0 +1,17 @@
+<!-- Scene 1. data-s="0" lights up on the first sentence, data-s="1" on the second. -->
+<g data-s="0">
+  <rect class="s-ink" x="110" y="430" width="740" height="6" rx="3"/>
+  <rect class="s-wall pop" x="170" y="190" width="150" height="200" rx="8"/>
+  <rect class="s-wall pop" x="405" y="190" width="150" height="200" rx="8"/>
+  <rect class="s-wall pop" x="640" y="190" width="150" height="200" rx="8"/>
+  <rect class="s-soft" x="195" y="230" width="100" height="10" rx="5"/><rect class="s-soft" x="195" y="260" width="70" height="10" rx="5"/>
+  <rect class="s-soft" x="430" y="230" width="100" height="10" rx="5"/><rect class="s-soft" x="430" y="260" width="70" height="10" rx="5"/>
+  <rect class="s-soft" x="665" y="230" width="100" height="10" rx="5"/><rect class="s-soft" x="665" y="260" width="70" height="10" rx="5"/>
+  <text x="480" y="130" font-size="34" font-weight="700" text-anchor="middle">Orders on paper</text>
+</g>
+<g data-s="1">
+  <path class="draw st-crit" d="M650 200 L780 380"/>
+  <path class="draw st-crit" d="M780 200 L650 380"/>
+  <text class="t-crit" x="715" y="480" font-size="26" font-weight="600" text-anchor="middle">lost</text>
+  <text class="t-mut" x="245" y="480" font-size="26" text-anchor="middle">how many loaves?</text>
+</g>

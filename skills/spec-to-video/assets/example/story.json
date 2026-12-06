@@ -1,0 +1,35 @@
+{
+  "title": "From paper slips to a tablet",
+  "subtitle": "The bakery's order plan, in under a minute",
+  "brand": "Order plan · the story",
+  "outro": { "title": "One tablet. Three steps.", "sub": "The full plan is in ORDER_PLAN.md" },
+  "say": { "ORDER_PLAN.md": "the order plan" },
+  "scenes": [
+    {
+      "title": "Where we are",
+      "art": "scenes/00.svg",
+      "segs": [
+        "Today, every order at the bakery is written on a paper slip.",
+        "Slips get lost, and nobody knows how many loaves to bake tomorrow."
+      ]
+    },
+    {
+      "title": "Three steps",
+      "art": "scenes/01.svg",
+      "segs": [
+        "The plan has three steps.",
+        "First, put one tablet at the counter.",
+        "Second, type each order in as it comes.",
+        "Third, print tomorrow's baking list every evening."
+      ]
+    },
+    {
+      "title": "How we know it worked",
+      "art": "scenes/02.svg",
+      "segs": [
+        "We will know it worked when no order is lost for a whole week.",
+        "And when the morning bake matches what people actually ordered."
+      ]
+    }
+  ]
+}

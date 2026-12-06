@@ -1,0 +1,17 @@
+name: check skills
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/check-skills.sh
+      - name: installer smoke test
+        run: |
+          export HOME="$(mktemp -d)"
+          ./install.sh --agent all
+          test -f "$HOME/.claude/skills/spec-to-video/SKILL.md"
+          test -f "$HOME/.agents/skills/spec-to-video/SKILL.md"
+          ./install.sh --agent all --uninstall
+          test ! -e "$HOME/.claude/skills/spec-to-video"
+      - run: python3 -c "import json; [json.load(open(f)) for f in ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']]"

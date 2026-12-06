@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+# spec-to-video projects you build while testing
+renders/
+*.mp4
