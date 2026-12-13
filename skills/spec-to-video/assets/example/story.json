@@ -1,9 +1,8 @@
 {
   "title": "From paper slips to a tablet",
-  "subtitle": "The bakery's order plan, in under a minute",
+  "subtitle": "A bakery’s order plan",
   "brand": "Order plan · the story",
-  "outro": { "title": "One tablet. Three steps.", "sub": "The full plan is in ORDER_PLAN.md" },
-  "say": { "ORDER_PLAN.md": "the order plan" },
+  "outro": { "title": "One tablet. Three steps.", "sub": "Bake what customers ordered." },
   "scenes": [
     {
       "title": "Where we are",
@@ -14,7 +13,7 @@
       ]
     },
     {
-      "title": "Three steps",
+      "title": "At the counter",
       "art": "scenes/01.svg",
       "segs": [
         "The plan has three steps.",

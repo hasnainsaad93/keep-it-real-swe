@@ -2,4 +2,6 @@
 node_modules/
 # spec-to-video projects you build while testing
 renders/
+spec-to-video-demo/
+spec-to-video-demo-[0-9]*/
 *.mp4

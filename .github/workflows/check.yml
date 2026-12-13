@@ -1,17 +1,34 @@
 name: check skills
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.19.0'
       - run: ./scripts/check-skills.sh
-      - name: installer smoke test
+      - name: Check scripts and validate story handling
         run: |
-          export HOME="$(mktemp -d)"
-          ./install.sh --agent all
-          test -f "$HOME/.claude/skills/spec-to-video/SKILL.md"
-          test -f "$HOME/.agents/skills/spec-to-video/SKILL.md"
-          ./install.sh --agent all --uninstall
-          test ! -e "$HOME/.claude/skills/spec-to-video"
+          for file in install.sh skills/spec-to-video/scripts/*.sh; do bash -n "$file"; done
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          node --test scripts/spec-to-video.test.mjs
+      - name: Install, validate the shipped demo and uninstall
+        run: |
+          installer="$PWD/install.sh"
+          cd "$(mktemp -d)"
+          "$installer" --project
+          for dir in .claude .agents; do
+            skill="$dir/skills/spec-to-video"
+            test -f "$skill/SKILL.md"
+            test -f "$skill/scripts/start.sh"
+            node "$skill/scripts/build.mjs" --validate --project "$skill/assets/example"
+          done
+          "$installer" --project --uninstall
+          test ! -e .claude/skills/spec-to-video
+          test ! -e .agents/skills/spec-to-video
       - run: python3 -c "import json; [json.load(open(f)) for f in ['.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']]"

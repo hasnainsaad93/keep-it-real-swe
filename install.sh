@@ -103,7 +103,7 @@ if [ ${#agents[@]} -eq 0 ] && [ ${#dirs[@]} -eq 0 ]; then
     agents=(all)
   else
     { [ -d "$HOME/.claude" ] || command -v claude >/dev/null 2>&1; } && agents+=(claude)
-    { [ -d "$HOME/.codex" ] || [ -d "$HOME/.agents" ] || command -v codex >/dev/null 2>&1; } && agents+=(agents)
+    { [ -d "$HOME/.codex" ] || [ -d "$HOME/.agents" ] || [ -d "$HOME/.gemini" ] || command -v codex >/dev/null 2>&1 || command -v gemini >/dev/null 2>&1; } && agents+=(agents)
     [ ${#agents[@]} -gt 0 ] || die "no agent found. Pass --agent claude|agents|all or --dir PATH"
   fi
 fi
@@ -156,6 +156,10 @@ done
 
 if [ "$uninstall" -eq 0 ]; then
   echo
-  echo "Done. Restart your agent (or start a new session) so it picks up the skills."
-  echo "Try: \"turn docs/SPEC.md into a narrated video\""
+  echo "Done. Start a new agent session."
+  if [ -f "${targets[0]}/spec-to-video/scripts/start.sh" ]; then
+    echo 'Try "Use spec-to-video to render the bundled demo with local narration."'
+    echo "Or run it directly with Node.js 22.19+, npx, FFmpeg and uv."
+    printf '  bash %q demo\n' "${targets[0]}/spec-to-video/scripts/start.sh"
+  fi
 fi
